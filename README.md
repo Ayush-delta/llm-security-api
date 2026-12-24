@@ -1,5 +1,6 @@
 # LLM Security Gateway
 
+[![CI](https://github.com/Ayush-delta/llm-security-api/actions/workflows/ci.yml/badge.svg)](https://github.com/Ayush-delta/llm-security-api/actions/workflows/ci.yml)
 ![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Async%20Gateway-009688?logo=fastapi&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-Lua%20Rate%20Limits-DC382D?logo=redis&logoColor=white)
